@@ -9,6 +9,9 @@ import Card from "./components/Card";
 import photo from "./assets/photo.jpg";
 import ProductCard from "./components/ProductCard";
 import ProfileCard from "./components/ProfileCard";
+import { use, useState } from "react";
+
+
 
 
 function App(){
@@ -77,6 +80,45 @@ function App(){
    function azul(){
     console.log("azul");
   }
+
+
+  const [contador, setContador] = useState(0);
+
+  function aumentar() {
+
+    setContador(contador + 1);
+  }
+
+  function disminuir () {
+    setContador(contador - 1);
+  }
+
+
+  function reset () {
+    setContador(0);
+
+  };
+
+
+
+
+
+
+
+
+
+  const [nombre, setNombre] = useState("");
+
+  const [edad, setEdad] = useState(0);
+
+  const [activo, setActivo] = useState(false);
+
+  const [mostrar, setMostrar] = useState(false);
+
+  const [menuAbierto, setMenuAbierto] = useState(false);
+
+  const [servicio, setServicio] = useState("");
+
 
 
 
@@ -305,10 +347,120 @@ function App(){
         />
      </section>
 
-     
+     <br />
 
-    
-     
+     <div className="container">
+
+      <h1 className="contador">{contador}</h1>
+      <div className="botonescotainer">
+      <button onClick={aumentar} className="boton">
+        Sumar
+      </button>
+
+      <button onClick={disminuir} className="boton">
+         restar
+         </button>
+
+         <button onClick={reset} className="boton-reset">
+          reset
+
+         </button>
+      </div>
+    </div>
+
+    <br />
+
+   
+
+    <div>
+
+      <input
+        type="text"
+        placeholder="Escribe tu nombre"
+        onChange={(event) => {
+          setNombre(event.target.value);
+        }}
+      />
+
+      <h1>
+        Hola {nombre}
+      </h1>
+
+    </div>
+
+    <br />
+
+    <div>
+
+      <button
+        onClick={() => setMostrar(!mostrar)}
+      >
+        Mostrar información
+      </button>
+
+      {mostrar && (
+        <p>
+          Esta información está visible.
+        </p>
+      )}
+
+    </div>
+
+    <button
+  onClick={() => setMenuAbierto(!menuAbierto)}
+>
+  ☰
+</button>
+<br />
+
+{menuAbierto && (
+  <nav>
+    <a>Inicio</a>
+    <a>Servicios</a>
+    <a>Contacto</a>
+  </nav>
+)}
+
+<br />
+
+ <div className="service-selector">
+
+  <h1>¿Qué servicio necesitas?</h1>
+
+  <div className="service-buttons">
+
+    <button
+      onClick={() => setServicio("Diseño Web")}
+    >
+      Diseño Web
+    </button>
+
+    <button
+      onClick={() => setServicio("Desarrollo React")}
+    >
+      Desarrollo React
+    </button>
+
+    <button
+      onClick={() => setServicio("Backend")}
+    >
+      Backend
+    </button>
+
+  </div>
+
+  {servicio && (
+    <div className="selected-service">
+      <span>Servicio seleccionado</span>
+      <h2>{servicio}</h2>
+    </div>
+  )}
+
+</div>
+<br />
+
+  
+
     <Footer/>
     
     </>

@@ -272,3 +272,102 @@ background:#2563eb;
 .contact-form button:hover {
   transform: translateY(-2px);
 }
+
+
+.service-selector {
+  max-width: 700px;
+  margin: 100px auto;
+  padding: 40px;
+  text-align: center;
+}
+
+.service-selector h1 {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.service-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.service-buttons button {
+  padding: 14px 24px;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  background: #1e293b;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.service-buttons button:hover {
+  transform: translateY(-3px);
+  border-color: #3b82f6;
+}
+
+.selected-service {
+  margin-top: 40px;
+  padding: 25px;
+  border-radius: 16px;
+  background: #1e293b;
+}
+
+.selected-service span {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.selected-service h2 {
+  margin-top: 8px;
+}
+
+
+
+
+
+
+/* Contador.css */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.contador {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.botones-container {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+
+}
+
+.boton {
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.boton-reset {
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
