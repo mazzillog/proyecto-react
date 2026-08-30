@@ -6,10 +6,21 @@ import ServiceCard from "./components/ServiceCard";
 import Card1example from "./components/Card1example";
 import Card2example from "./components/Card2example";
 import Card from "./components/Card";
-import photo from "./assets/photo.jpg";
 import ProductCard from "./components/ProductCard";
 import ProfileCard from "./components/ProfileCard";
 import { use, useState } from "react";
+import PasswordToggle  from "./components/PasswordToggle";
+import DynamicInput from "./components/DynamicInput";
+import "./styles/login.css";
+import Login  from "./components/login";
+import "./styles/modal.css";
+import Modal from "./components/Modal";
+
+
+
+
+
+
 
 
 
@@ -128,6 +139,8 @@ function App(){
 
     <Navbar/>
     <Hero/>
+
+    
 
     <h1>formulario.</h1>
 
@@ -459,7 +472,18 @@ function App(){
 </div>
 <br />
 
-  
+<PasswordToggle/>
+<br />
+<DynamicInput/>
+<br />
+<Login/>
+<br />
+<Modal/>
+
+
+
+  <br />
+
 
     <Footer/>
     
